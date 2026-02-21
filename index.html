@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IP Address Tracker</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: url(images/pattern-bg-desktop.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        color: white;
+        padding: 40px 20px;
+      }
+      .izdeu {
+        display: flex;
+        margin-bottom: 20px;
+      }
+      .izdeu input {
+        padding: 10px;
+        width: 300px;
+        border: none;
+        border-radius: 8px 0 0 8px;
+        outline: none;
+      }
+      .izdeu button {
+        padding: 10px 20px;
+        border: none;
+        background: black;
+        color: white;
+        border-radius: 0 8px 8px 0;
+        cursor: pointer;
+      }
+      .main {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background: white;
+        padding: 20px;
+        width: 80%;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        position: absolute;
+        top: 190px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 1;
+      }
+      .info {
+        text-align: center;
+        flex: 1;
+        border-right: 1px solid #ddd;
+      }
+      .info p {
+        margin: 0;
+        font-size: 12px;
+        color: gray;
+        letter-spacing: 1px;
+      }
+      .info strong {
+        font-size: 18px;
+        display: block;
+        margin-top: 5px;
+      }
+      .photo {
+        width: 100%;
+        height: 700px;
+        z-index: 0;
+      }
+      img {
+        object-fit: cover;
+        width: 1520px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="top">
+        <h1>IP Address Tracker</h1>
+        <div class="izdeu">
+          <input
+            type="text"
+            placeholder="Search for any IP address or domain"
+          />
+          <button>Search</button>
+        </div>
+      </div>
+      <div class="main">
+        <!-- <div class="info">
+          <p>IP ADDRESS</p>
+          <strong>192.212.174.101</strong>
+        </div>
+        <div class="info">
+          <p>LOCATION</p>
+          <strong>Brooklyn, NY 10001</strong>
+        </div>
+        <div class="info">
+          <p>TIMEZONE</p>
+          <strong>UTC -05:00</strong>
+        </div>
+        <div class="info">
+          <p>ISP</p>
+          <strong>SpaceX Starlink</strong>
+        </div>-->
+      </div>
+      <div class="photo">
+      <img src="Screenshot 2026-02-21 134048.png" alt="map" class="map"  style="overflow: hidden;"/> 
+      </div>
+    </div>
+    <script>
+      const btn = document.querySelector("button");
+      const search = document.querySelector("input");
+      const box = document.querySelector(".main");
+      const suret = document.querySelector(".photo");
+      const URL = "./data.json";
+
+      btn.addEventListener("click", async function() {
+        const promise = await fetch(URL);
+        const data = await promise.json();
+        box.innerHTML = '';
+
+        for (let i = 0; data.length; i++) {
+        const currentCity = data[i].id.trim().toLowerCase();
+        const izdeu = search.value.toLowerCase().trim();
+
+        if (currentCity.includes(izdeu)) {
+          box.innerHTML = `
+        <div class="info">
+          <p>IP ADDRESS</p>
+          <strong>${data[i].ip_address}</strong>
+        </div>
+        <div class="info">
+          <p>LOCATION</p>
+          <strong>${data[i].location.city}, ${data[i].location.region}</strong>
+        </div>
+        <div class="info">
+          <p>TIMEZONE</p>
+          <strong>${data[i].timezone}</strong>
+        </div>
+        <div class="info">
+          <p>ISP</p>
+          <strong>${data[i].isp}</strong>
+        </div>`;
+      suret.innerHTML = `<img src="${data[i].wiki_article.image_url}" alt="map" class="map" style="object-fit: cover; overflow: hidden;"/>`;
+        };
+      };
+      })
+    </script>
+  </body>
+</html>

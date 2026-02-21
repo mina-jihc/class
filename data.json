@@ -1,0 +1,128 @@
+[
+  {
+    "id": "almaty",
+    "ip_address": "95.161.227.10",
+    "location": {
+      "city": "Almaty",
+      "region": "ALA",
+      "country": "Kazakhstan",
+      "postal_code": "050000",
+      "coordinates": { "lat": 43.2389, "lng": 76.8897 }
+    },
+    "timezone": "UTC +05:00",
+    "isp": "Kazakhtelecom JSC",
+    "wiki_article": {
+      "title": "Алматы — Қазақстанның мәдени астанасы",
+      "summary": "Алматы — Қазақстанның ең ірі мегаполисі, Іле Алатауының баурайында орналасқан. Ол еліміздің ғылыми, мәдени және қаржылық орталығы болып табылады.",
+      "image_url": "almaty.jpg"
+    }
+  },
+  {
+    "id": "london",
+    "ip_address": "104.26.12.31",
+    "location": {
+      "city": "London",
+      "region": "ENG",
+      "country": "United Kingdom",
+      "postal_code": "EC1A",
+      "coordinates": { "lat": 51.5074, "lng": -0.1278 }
+    },
+    "timezone": "UTC +00:00",
+    "isp": "British Telecommunications",
+    "wiki_article": {
+      "title": "London — The Global City",
+      "summary": "London is the capital and largest city of the United Kingdom. It is a major global city and a world leader in finance, arts, and commerce.",
+      "image_url": "london.jpg"
+    }
+  },
+  {
+    "id": "new-york",
+    "ip_address": "192.212.174.101",
+    "location": {
+      "city": "Brooklyn, NY",
+      "region": "NY",
+      "country": "United States",
+      "postal_code": "10001",
+      "coordinates": { "lat": 40.6782, "lng": -73.9442 }
+    },
+    "timezone": "UTC -05:00",
+    "isp": "SpaceX Starlink",
+    "wiki_article": {
+      "title": "New York City — The Big Apple",
+      "summary": "New York City is the most populous city in the United States and a worldwide hub for finance, culture, and media.",
+      "image_url": "new.jpg"
+    }
+  },
+  {
+    "id": "tokyo",
+    "ip_address": "133.1.2.5",
+    "location": {
+      "city": "Tokyo",
+      "region": "TK",
+      "country": "Japan",
+      "postal_code": "100-0001",
+      "coordinates": { "lat": 35.6762, "lng": 139.6503 }
+    },
+    "timezone": "UTC +09:00",
+    "isp": "NTT Communications",
+    "wiki_article": {
+      "title": "Tokyo — The Neotech Metropolis",
+      "summary": "Tokyo is the capital of Japan and the world's most populous metropolitan area, blending ultramodern technology with traditional temples.",
+      "image_url": "https://res.cloudinary.com/aenetworks/image/upload/c_fill,w_1200,h_630,g_auto/dpr_auto/f_auto/q_auto:eco/v1/gettyimages-1390815938"
+    }
+  },
+  {
+    "id": "dubai",
+    "ip_address": "94.200.10.20",
+    "location": {
+      "city": "Dubai",
+      "region": "DU",
+      "country": "United Arab Emirates",
+      "postal_code": "00000",
+      "coordinates": { "lat": 25.2048, "lng": 55.2708 }
+    },
+    "timezone": "UTC +04:00",
+    "isp": "Emirates Telecommunications Group",
+    "wiki_article": {
+      "title": "Dubai — City of Gold",
+      "summary": "Dubai is the largest city in the UAE, famous for luxury shopping, ultramodern architecture, and a lively nightlife scene.",
+      "image_url": "dubai.jpg"
+    }
+  },
+  {
+    "id": "istanbul",
+    "ip_address": "176.232.0.0",
+    "location": {
+      "city": "Istanbul",
+      "region": "34",
+      "country": "Turkey",
+      "postal_code": "34000",
+      "coordinates": { "lat": 41.0082, "lng": 28.9784 }
+    },
+    "timezone": "UTC +03:00",
+    "isp": "Türk Telekom",
+    "wiki_article": {
+      "title": "Istanbul — Where East Meets West",
+      "summary": "Istanbul is a major city in Turkey that straddles Europe and Asia across the Bosphorus Strait. Its Old City reflects cultural influences of the many empires that once ruled here.",
+      "image_url": "istanbul.jpg"
+    }
+  },
+  {
+    "id": "paris",
+    "ip_address": "37.160.0.0",
+    "location": {
+      "city": "Paris",
+      "region": "IDF",
+      "country": "France",
+      "postal_code": "75001",
+      "coordinates": { "lat": 48.8566, "lng": 2.3522 }
+    },
+    "timezone": "UTC +01:00",
+    "isp": "Orange S.A.",
+    "wiki_article": {
+      "title": "Paris — The City of Light",
+      "summary": "Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy, and culture.",
+      "image_url": "paris.webp"
+    }
+  }
+]
